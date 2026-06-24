@@ -4,6 +4,7 @@
   "description": "Lightweight system metrics dashboard with real-time monitoring",
   "main": "src/app.js",
   "scripts": {
+    "setup": "node scripts/setup-env.js",
     "start": "node src/app.js",
     "dev": "nodemon src/app.js",
     "test": "jest --coverage",
